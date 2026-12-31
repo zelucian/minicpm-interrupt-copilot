@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interruptible Copilot — MiniCPM-o 5.5</title>
+<style>
+body{margin:0;font-family:system-ui;background:#0b1020;color:#eef2ff}
+.wrap{max-width:480px;margin:auto;padding:20px}
+h1{font-size:26px;line-height:1.2}.sub{color:#9fb0d8}
+.card{background:#151c36;border:1px solid #2a3766;border-radius:16px;padding:16px;margin:14px 0}
+.bar{height:26px;border-radius:8px;margin:6px 0;color:#0b1020;font-weight:700;padding-left:10px;line-height:26px}
+#log{min-height:120px;white-space:pre-wrap;font-size:15px}
+#tool{display:none;background:#123524;border-color:#2f9e63}
+button{background:#4f46e5;color:#fff;border:0;border-radius:12px;padding:12px 18px;font-size:16px;cursor:pointer}
+input{width:100%;padding:10px;border-radius:10px;border:1px solid #2a3766;background:#0b1020;color:#fff;margin:8px 0}
+.badge{display:inline-block;background:#1e2a52;border-radius:99px;padding:3px 10px;font-size:12px}
+</style></head><body><div class="wrap">
+<span class="badge">MiniCPM-o 5.5 Innovation Challenge</span>
+<h1>I talked over an AI — and it changed its mind mid-sentence</h1>
+<p class="sub">Full-duplex copilot watching this screen. Interrupt it any time.</p>
+
+<div class="card" id="budget"><h2>Monthly budget</h2>
+<div class="bar" style="width:92%;background:#f59e0b">Rent $900</div>
+<div class="bar" style="width:55%;background:#38bdf8">Food $540</div>
+<div class="bar" style="width:34%;background:#a78bfa">Transport $330</div>
+<div class="bar" style="width:22%;background:#34d399">Fun $210</div>
+</div>
+
+<div class="card" id="tool"><h2>⏱ Timer tool</h2><p id="tooltext">—</p></div>
+<div class="card"><h2>Conversation</h2><div id="log">Press start, then speak. Try interrupting mid-sentence.</div></div>
+
+<input id="key" type="password" placeholder="ModelBest API key (leave empty = mock mode)">
+<button id="start">Start session</button>
+<button id="barge" disabled>Interrupt: “set a 10-second timer, biggest expense?”</button>
+<p class="sub" id="status">Mock mode ready. Real mode needs API key + mic/screen permission.</p>
+</div>
+<script src="app.js"></script></body></html>
